@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+*.env
+env/
+
+# JSON configs
+config.json
+job_*.json
+
+# Docs
+*.docx
+*.pdf
+*.txt
